@@ -1,4 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <rect width="128" height="128" rx="28" fill="#88a88e" />
-  <circle cx="64" cy="64" r="30" fill="#ffffff" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#3E6B4F" />
+      <stop offset="100%" stop-color="#294D37" />
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#14291C" flood-opacity="0.28" />
+    </filter>
+  </defs>
+
+  
+  <rect x="32" y="32" width="448" height="448" rx="112" ry="112" fill="url(#bgGrad)" />
+
+  
+  <path d="M 96 322 Q 138 334, 152 302 C 162 280, 134 274, 138 298 C 142 322, 184 328, 214 300" fill="none" stroke="#F6ECD5" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 9" opacity="0.85" />
+  
+  
+  <path d="M 218 118 L 222 128 L 232 132 L 222 136 L 218 146 L 214 136 L 204 132 L 214 128 Z" fill="#F6ECD5" opacity="0.9" />
+  <path d="M 358 228 L 362 238 L 372 242 L 362 246 L 358 256 L 354 246 L 344 242 L 354 238 Z" fill="#F6ECD5" opacity="0.9" />
+  <path d="M 186 276 L 190 284 L 199 285 L 192 291 L 194 300 L 186 295 L 178 300 L 180 291 L 173 285 L 182 284 Z" fill="#F6ECD5" opacity="0.9" />
+  <circle cx="152" cy="142" r="3" fill="#F6ECD5" opacity="0.7" />
+  <circle cx="242" cy="126" r="2.5" fill="#F6ECD5" opacity="0.7" />
+  <circle cx="378" cy="212" r="2.5" fill="#F6ECD5" opacity="0.7" />
+  <circle cx="348" cy="272" r="3" fill="#F6ECD5" opacity="0.7" />
+
+  
+  <g filter="url(#softShadow)">
+    
+    <polygon points="148,206 378,128 214,226" fill="#9BB87A" stroke="#2D4A36" stroke-width="4.5" stroke-linejoin="round" />
+    
+    
+    <polygon points="214,226 378,128 224,296" fill="#5D875B" stroke="#2D4A36" stroke-width="4.5" stroke-linejoin="round" />
+    
+    
+    <polygon points="224,296 266,246 250,276" fill="#466B47" stroke="#2D4A36" stroke-width="4.5" stroke-linejoin="round" />
+
+    
+    <polygon points="250,238 378,128 314,312" fill="#FBF2D8" stroke="#2D4A36" stroke-width="4.5" stroke-linejoin="round" />
+    
+    <polygon points="250,238 378,128 282,226" fill="#FFF9EA" />
+  </g>
+
+  
+  <g>
+    
+    <ellipse cx="282" cy="235" rx="8" ry="5" fill="#F4A298" opacity="0.8" />
+    <ellipse cx="330" cy="218" rx="8" ry="5" fill="#F4A298" opacity="0.8" />
+    
+    <circle cx="290" cy="224" r="5" fill="#263B2D" />
+    <circle cx="288.5" cy="222.5" r="1.5" fill="#FFFFFF" />
+    <circle cx="322" cy="212" r="5" fill="#263B2D" />
+    <circle cx="320.5" cy="210.5" r="1.5" fill="#FFFFFF" />
+    
+    <path d="M 301 224 Q 308 232, 314 220" fill="none" stroke="#263B2D" stroke-width="3.5" stroke-linecap="round" />
+    
+    <path d="M 304 274 C 304 269, 296 269, 296 275 C 296 280, 304 285, 304 287 C 304 285, 312 280, 312 275 C 312 269, 304 269, 304 274 Z" fill="#E87A6D" stroke="#2D4A36" stroke-width="2.5" stroke-linejoin="round" />
+  </g>
+
+  
+  <g transform="translate(174, 166)">
+    
+    <path d="M 14 14 Q 2 4, 0 0 Q 10 0, 14 12" fill="#7CA866" stroke="#2D4A36" stroke-width="2.8" stroke-linejoin="round" />
+    <path d="M 14 14 Q 26 2, 28 -2 Q 18 -2, 14 12" fill="#8FB978" stroke="#2D4A36" stroke-width="2.8" stroke-linejoin="round" />
+    <line x1="14" y1="18" x2="14" y2="10" stroke="#2D4A36" stroke-width="2.8" stroke-linecap="round" />
+    
+    <polygon points="4,22 24,22 21,36 7,36" fill="#C97B53" stroke="#2D4A36" stroke-width="3" stroke-linejoin="round" />
+    <rect x="2" y="17" width="24" height="6" rx="2" fill="#D98B62" stroke="#2D4A36" stroke-width="3" />
+  </g>
+
+  
+  <g transform="translate(168, 214) rotate(12)">
+    
+    <path d="M 7 14 L 7 8 C 7 2, 19 2, 19 8 L 19 14" fill="none" stroke="#CBD5D0" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 7 14 L 7 8 C 7 2, 19 2, 19 8 L 19 14" fill="none" stroke="#2D4A36" stroke-width="1.5" stroke-linecap="round" />
+    
+    <rect x="2" y="13" width="22" height="19" rx="4" fill="#E5BA63" stroke="#2D4A36" stroke-width="3" />
+    
+    <circle cx="13" cy="21" r="2.2" fill="#2D4A36" />
+    <path d="M 13 21 L 11.5 27 L 14.5 27 Z" fill="#2D4A36" />
+  </g>
+
+  
+  <text x="256" y="408" text-anchor="middle" font-family="&#39;Nunito&#39;, &#39;Quicksand&#39;, &#39;Rounded Mplus 1c&#39;, &#39;Trebuchet MS&#39;, sans-serif" font-weight="800" font-size="76" letter-spacing="2" fill="#FBF2D8">SOULpi</text>
 </svg>
