@@ -1,6 +1,6 @@
 {
-  "name": "Günlük Kontrol Merkezi",
-  "short_name": "Kontrol",
+  "name": "SOULpi",
+  "short_name": "SOULpi",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
